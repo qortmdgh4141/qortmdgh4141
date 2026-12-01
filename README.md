@@ -33,7 +33,7 @@ I'm interested in developing **reinforcement learning (rl)** algorithms for long
 
 ### 🎓 Publications <br/> 
 --------------------------
-**< &nbsp; 2026.07.01 &nbsp;&nbsp; ~ &nbsp;&nbsp; 2027.02.28 &nbsp; >**
+**< &nbsp; 2026.06.01 &nbsp;&nbsp; ~ &nbsp;&nbsp; 2027.02.28 &nbsp; >**
 - _**Title** &nbsp;&nbsp; : &nbsp;&nbsp; Offline Force-Aware Residual Adaptation for Contact-Rich Manipulation_ <br/>
 - _**Authors** &nbsp;&nbsp; : &nbsp;&nbsp; Sunyub Kim, Yejun Kim, Seungho Baek, Juneseo Kim, Yusung Kim_ <br/>
 - _**Conference Name** &nbsp;&nbsp; : &nbsp;&nbsp; AAAI (AAAI Conference on Artificial Intelligence)_ <br/>
